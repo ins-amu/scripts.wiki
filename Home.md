@@ -20,7 +20,7 @@ The pipeline was tested on a Debian wheezy 64 bits
 - fsl: tested with fsl 5.0
 
 #### Installation
-Please see [installation steps](scripts_installation_steps.md)
+Please see [installation steps](Installation\ Steps.md)
 
 #### Run the pipeline 
 - Create a main directory, all data and processed data files will be in this main directory

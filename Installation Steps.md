@@ -82,26 +82,44 @@ Matlab Runtime Compiler
 MRTRIX
 ======
 
-[Download mrtrix 0.2-11](http://www.nitrc.org/projects/mrtrix)
+# Installation
 
-Need an NTRIC account to download + license
+You will need the following libraries:
 
-[install mrtrix](http://www.brain.org.au/software/mrtrix/install/unix.html)
+    sudo apt-get install g++ libgsl0-dev zlib1g-dev libqt4-dev libgl1-mesa-dev
 
-$ sudo apt-get install g++ python libglib2.0-dev libgtk2.0-dev libglibmm-2.4-dev libgtkmm-2.4-dev libgtkglext1-dev libgsl0-dev libgl1-mesa-dev libglu1-mesa-dev
+Clone mrtrix 3 git repository: 
 
-                   tar xfj mrtrix-0.2.XX.bz2
-                   cd mrtrix-0.2.12/
-                   ./build 
+    git clone https://github.com/jdtournier/mrtrix3.git
+
+Configure the mrtrix install
+
+    cd mrtrix3
+   ./configure
+
+Build the binaries
+
+   ./build
 
 
+# Set up MRtrix3:
 
-Add to mrtrix to your PATH (in your .bashrc)
+Create an MRtrix configuration file:
 
-    /opt/mrtrix/bin
+   echo "NumberOfThreads: #" > ~/.mrtrix.conf
 
-Before running the pipeline
-    source $FREESURFER_HOME/SetUpFreeSurfer.sh
+Replace the '#' with the number of threads your CPU supports.
+
+Set your PATH in the shell startup file:
+
+   echo export PATH=$(pwd)/bin:\$PATH >> ~/.bashrc
+
+Close the terminal and start another one to ensure the startup file is read (or just type 'bash')
+
+Type `mrview` to check that everything works
+
+Additional informations can be found on [mrtrix3 github page](https://github.com/jdtournier/mrtrix3/wiki/Installing-on-Linux)
+
 
 FSL
 ===
