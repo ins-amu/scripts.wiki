@@ -82,7 +82,7 @@ Matlab Runtime Compiler
 MRTRIX
 ======
 
-# Installation
+### Installation
 
 You will need the following libraries:
 
@@ -95,24 +95,24 @@ Clone mrtrix 3 git repository:
 Configure the mrtrix install
 
     cd mrtrix3
-   ./configure
+    ./configure
 
 Build the binaries
 
-   ./build
+    ./build
 
 
-# Set up MRtrix3:
+### Set up MRtrix3:
 
 Create an MRtrix configuration file:
 
-   echo "NumberOfThreads: #" > ~/.mrtrix.conf
+    echo "NumberOfThreads: #" > ~/.mrtrix.conf
 
 Replace the '#' with the number of threads your CPU supports.
 
 Set your PATH in the shell startup file:
 
-   echo export PATH=$(pwd)/bin:\$PATH >> ~/.bashrc
+    echo export PATH=$(pwd)/bin:\$PATH >> ~/.bashrc
 
 Close the terminal and start another one to ensure the startup file is read (or just type 'bash')
 
