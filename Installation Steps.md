@@ -1,23 +1,24 @@
-The pipeline was tested on a Debian wheezy 64 bits, gcc version 4.6.3
+The pipeline was tested on a Debian wheezy 64 bits, gcc version 4.6.3.
+To check your version of linux:
 
 
     uname -a
-    Linux prometheus 3.2.0-4-amd64 #1 SMP Debian 3.2.54-2 x86_64 GNU/Linux
+    Linux bobby 3.2.0-4-amd64 #1 SMP Debian 3.2.54-2 x86_64 GNU/Linux
 
 
-Python
-======
+####Python
 
+You can install a package with all the necessary libraries:
 [Follow the snake:](http://continuum.io/downloads)
-
+To check your python:
     which python
-    /home/paula/anaconda/bin/python
+    /home/bob/anaconda/bin/python
 
 
-Freesurfer
-==========
+####Freesurfer
 
-[Download fressurfer Stable 5.3 for Linux x64:](http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
+
+[Download freesurfer Stable 5.3 for Linux x64:](http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 You will have to register and get a license key. 
 
 [Install freesurfer](http://surfer.nmr.mgh.harvard.edu/fswiki/LinuxInstall)
@@ -50,28 +51,14 @@ Configure freesurfer:
 Change SUBJECTS_DIR and add to .bashrc
 Create the subjects dir
 
-
-Brainvisa
-=========
-
-[Download Brainvisa 4.4.0 for Linux 64 bits](http://brainvisa.info/downloadpage.html)
-
-Install it:
-
-    tar jxvf brainvisa-Mandriva-2008.0-x86_64-4.4.0-2013_11_18.tar.bz2 
+####Matlab
 
 
-
-Matlab
-======
-
-    Up to you
-
-but you can install
+    It's not mandatory, as you can install:
 
 
-Matlab Runtime Compiler
-=======================
+####Matlab Runtime Compiler
+
 
 [Download MRC 8.1 for Matlab 2013a](wget http://www.mathworks.fr/supportfiles/MCR_Runtime/R2013a/MCR_R2013a_glnxa64_installer.zip)
 
@@ -79,10 +66,10 @@ Matlab Runtime Compiler
     ./intall -mode silent -agreeToLicense yes 
 
 
-MRTRIX
-======
+####MRtrix 3
 
-### Installation
+
+##### Installation
 
 You will need the following libraries:
 
@@ -102,7 +89,7 @@ Build the binaries
     ./build
 
 
-### Set up MRtrix3:
+##### Set up MRtrix3:
 
 Create an MRtrix configuration file:
 
@@ -121,8 +108,7 @@ Type `mrview` to check that everything works
 Additional informations can be found on [mrtrix3 github page](https://github.com/jdtournier/mrtrix3/wiki/Installing-on-Linux)
 
 
-FSL
-===
+####FSL
 
 You can download FSL on the [neurodebian repository](http://neuro.debian.net/pkgs/fsl-5.0-core.html?highlight=fsl)
 
