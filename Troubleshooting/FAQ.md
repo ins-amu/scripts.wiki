@@ -10,8 +10,9 @@ You should set the freesurfer directory in the guest hard drive
 Check if you have enough RAM memory.
 For instance, HCP dataset uncompressed for dMRI are huge (8 Gb), if they cannot hold in memory the pipeline will fail.
 
-##### When creating different subparcellations the pipeline fails
-I don't know yet for this one
+##### When creating different subparcellations the pipeline fails with "out of range subscript" error.
+This happens because you T1 or more likely your dMRI data goes "out of the borders", i.e. the brain does not fit totally in the recorder MRI. Therefore the projection to the surface fails at the voxel is actually out
+of MRI. I don't have a solution to solve this issue yet.
 
 ##### I have two big regions when checking the region mapping for the surface, which one should I delete.
 Probably none of them, they should be connected. 
