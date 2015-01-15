@@ -125,22 +125,24 @@ already available, skip to step 2.
 
 1. Add the NeuroDebian repositories to your source list
 
-```bash
-$ wget -O- http://neuro.debian.net/lists/wheezy.de-m.full | sudo tee /etc/apt/sources.list.d/neurodebian.sources.list
-...
-$ sudo apt-key adv --recv-keys --keyserver pgp.mit.edu 2649A5A9
-```
+   ```bash
+   $ wget -O- http://neuro.debian.net/lists/wheezy.de-m.full | sudo tee /etc/apt/sources.list.d   /neurodebian.sources.list
+   ```
 
-Then update your package list
+   ```bash
+   $ sudo apt-key adv --recv-keys --keyserver pgp.mit.edu 2649A5A9
+   ```
 
-```bash
-sudo apt-get update
-```
+   ```bash
+   $ sudo apt-get update
+   ```
+
+   Then update your package list
 
 2. Install the FSL 5.0 core package
 
-```bash
-$ sudo apt-get install fsl-5.0-core
-```
+   ```bash
+   $ sudo apt-get install fsl-5.0-core
+   ```
 
-If you skipped step 1 you'll need to `sudo ln -s /usr/bin/fsl5.0-fslreorient2std /usr/bin/fslreorient2std`.
+   If you skipped step 1 you'll need to `sudo ln -s /usr/bin/fsl5.0-fslreorient2std /usr/bin/fslreorient2std`.
