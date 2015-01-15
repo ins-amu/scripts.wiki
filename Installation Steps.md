@@ -68,6 +68,7 @@ of MATLAB or with pre-compiled scripts which require installing the
 with the following:
 
 ```bash
+mkdir mcrinstaller && cd mcrinstaller &&\
 wget http://www.mathworks.fr/supportfiles/MCR_Runtime/R2013a/MCR_R2013a_glnxa64_installer.zip &&\
 unzip MCR_R2013a_glnxa64_installer.zip &&\
 ./install -mode silent -agreeToLicense yes
