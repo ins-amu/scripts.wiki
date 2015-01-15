@@ -71,8 +71,10 @@ with the following:
 mkdir mcrinstaller && cd mcrinstaller &&\
 wget http://www.mathworks.fr/supportfiles/MCR_Runtime/R2013a/MCR_R2013a_glnxa64_installer.zip &&\
 unzip MCR_R2013a_glnxa64_installer.zip &&\
-./install -mode silent -agreeToLicense yes
+sudo ./install -mode silent -agreeToLicense yes
 ```
+
+The `./install` command requires `sudo` to install to `/usr/local`. If you cannot `sudo` or don't wish to install to `/usr/local`, run `./install` without arguments to use the GUI to choose an appropriate installation path.
 
 ####MRtrix 3
 
