@@ -143,3 +143,4 @@ sudo apt-get update
 $ sudo apt-get install fsl-5.0-core
 ```
 
+If you skipped step 1 you'll need to `sudo ln -s /usr/bin/fsl5.0-fslreorient2std /usr/bin/fslreorient2std`.
