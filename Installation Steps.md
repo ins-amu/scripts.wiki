@@ -60,20 +60,18 @@ Configure freesurfer:
 Change SUBJECTS_DIR and add to .bashrc
 Create the subjects dir
 
-####Matlab
+#### MATLAB or MATLAB Compiler Runtime (MCR)
 
+A few MATLAB scripts are required, which you can run with your copy
+of MATLAB or with pre-compiled scripts which require installing the
+(free) MCR (v8.1 corresponding to MATLAB 2013a), which can be done
+with the following:
 
-    It's not mandatory, as you can install:
-
-
-####Matlab Runtime Compiler
-
-
-[Download MRC 8.1 for Matlab 2013a](wget http://www.mathworks.fr/supportfiles/MCR_Runtime/R2013a/MCR_R2013a_glnxa64_installer.zip)
-
-    unzip MCR_R2013a_glnxa64_installer.zip
-    ./intall -mode silent -agreeToLicense yes 
-
+```bash
+wget http://www.mathworks.fr/supportfiles/MCR_Runtime/R2013a/MCR_R2013a_glnxa64_installer.zip &&\
+unzip MCR_R2013a_glnxa64_installer.zip &&\
+./install -mode silent -agreeToLicense yes
+```
 
 ####MRtrix 3
 
