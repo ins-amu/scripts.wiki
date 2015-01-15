@@ -1,10 +1,10 @@
 The pipeline was tested on a Debian wheezy 64 bits, gcc version 4.6.3.
 To check your version of linux:
 
-
-    uname -a
-    Linux bobby 3.2.0-4-amd64 #1 SMP Debian 3.2.54-2 x86_64 GNU/Linux
-
+```bash
+$ uname -a
+Linux bobby 3.2.0-4-amd64 #1 SMP Debian 3.2.54-2 x86_64 GNU/Linux
+```
 
 #### Python
 
@@ -119,16 +119,26 @@ Additional informations can be found on [mrtrix3 github page](https://github.com
 
 ####FSL
 
-You can download FSL on the [neurodebian repository](http://neuro.debian.net/pkgs/fsl-5.0-core.html?highlight=fsl)
+You can download FSL on the [neurodebian repository](http://neuro.debian.net/pkgs/fsl-5.0-core.html?highlight=fsl). For the most recent Ubuntu release, 14.10, this package is
+already available, skip to step 2.
 
-to install neurodebian
+1. Add the NeuroDebian repositories to your source list
 
-    wget -O- http://neuro.debian.net/lists/wheezy.de-m.full | sudo tee /etc/apt/sources.list.d/neurodebian.sources.list
-    sudo apt-key adv --recv-keys --keyserver pgp.mit.edu 2649A5A9
+```bash
+$ wget -O- http://neuro.debian.net/lists/wheezy.de-m.full | sudo tee /etc/apt/sources.list.d/neurodebian.sources.list
+...
+$ sudo apt-key adv --recv-keys --keyserver pgp.mit.edu 2649A5A9
+```
 
-    sudo apt-get update
-    
-To install fsl-5.0-core:
+Then update your pacakge list
 
-    sudo apt-get install fsl-5.0-core
+```bash
+sudo apt-get update
+```
+
+2. Install the FSL 5.0 core package
+
+```bash
+$ sudo apt-get install fsl-5.0-core
+```
 
