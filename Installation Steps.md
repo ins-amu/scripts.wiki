@@ -131,7 +131,7 @@ $ wget -O- http://neuro.debian.net/lists/wheezy.de-m.full | sudo tee /etc/apt/so
 $ sudo apt-key adv --recv-keys --keyserver pgp.mit.edu 2649A5A9
 ```
 
-Then update your pacakge list
+Then update your package list
 
 ```bash
 sudo apt-get update
