@@ -6,17 +6,26 @@ To check your version of linux:
     Linux bobby 3.2.0-4-amd64 #1 SMP Debian 3.2.54-2 x86_64 GNU/Linux
 
 
-####Python
+#### Python
 
-You can install a package with all the necessary libraries:
-[Follow the snake:](http://continuum.io/downloads)
-To check your python:
-    which python
-    /home/bob/anaconda/bin/python
+NumPy and MatPlotLib are required, and easily installed on Debian like systems with 
 
+`sudo apt-get install python-numpy python-matplotlib`
 
-####Freesurfer
+For any other case, it may be easier to install Continuum's [Miniconda](http://conda.pydata.org/miniconda.html), and setup and activate an environment with the command 
 
+```bash
+$ conda create -n scripts numpy matplotlib
+...
+$ source activate scripts
+...
+```
+
+If the follow runs without error, you're good to go
+
+`python -c "import numpy, matplotlib"`
+
+#### Freesurfer
 
 [Download freesurfer Stable 5.3 for Linux x64:](http://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall)
 You will have to register and get a license key. 
