@@ -35,3 +35,7 @@ In this main directory you must have:
 cd path_to_scripts
 bash main_surface.sh -c path_to_config/config.sh
 ```
+
+#### Troubleshootings
+Please check first the [FAQ](FAQ.md) page and the [issues](https://github.com/timpx/scripts/issues) to see if the bug is known.
+Otherwise you can submit a new issue.
