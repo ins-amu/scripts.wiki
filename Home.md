@@ -37,5 +37,5 @@ bash main_surface.sh -c path_to_config/config.sh
 ```
 
 #### Troubleshootings
-Please check first the [FAQ](FAQ.md) page and the [issues](https://github.com/timpx/scripts/issues) to see if the bug is known.
+Please check first the [FAQ](https://github.com/timpx/scripts/wiki/FAQ.md) page and the [issues](https://github.com/timpx/scripts/issues) to see if the bug is known.
 Otherwise you can submit a new issue.
