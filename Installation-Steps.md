@@ -43,10 +43,10 @@ already available, skip to step 2.
 
    Then update your package list
 
-2. Install the FSL 5.0 core package
+2. Install the FSL 5.0 core package and fsl-first-data package
 
    ```bash
-   sudo apt-get install fsl-5.0-core
+   sudo apt-get install fsl-5.0-core fsl-first-data
    ```
 3. Add FSL to your bashrc
 ```bash
@@ -140,15 +140,15 @@ The `./install` command requires `sudo` to install to `/usr/local`. If you canno
     ```
    Replace the '#' with the number of threads your CPU supports.
 
-   Set your PATH in the shell startup file:
+   Set your PATH in the shell startup file and the path to the scripts of MRtrix3:
     ```bash
-    echo export PATH=$(pwd)/bin:\$PATH >> ~/.bashrc
+    echo export PATH=$(pwd)/scripts:$(pwd)/bin:\$PATH >> ~/.bashrc
     ```
    Close the terminal and start another one to ensure the startup file is read (or just type 'bash')
 
    Type `mrview` to check that everything works
 
-   Additional informations can be found on [mrtrix3 github page](https://github.com/jdtournier/mrtrix3/wiki/Installing-on-Linux)
+    Additional informations can be found on [mrtrix3 github page](https://github.com/jdtournier/mrtrix3/wiki/Installing-on-Linux)
 
 #### SCRIPTS
 
