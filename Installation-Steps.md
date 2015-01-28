@@ -150,6 +150,18 @@ The `./install` command requires `sudo` to install to `/usr/local`. If you canno
 
     Additional informations can be found on [mrtrix3 github page](https://github.com/jdtournier/mrtrix3/wiki/Installing-on-Linux)
 
+#### MNE
+
+You need first to register in [MNE website](http://www.nmr.mgh.harvard.edu/martinos/userInfo/data/MNE_register/index.php), then download the package.
+
+```bash
+tar xzvf MNE-2.7.0-3106-Linux-x86_64.tar.gz
+mv MNE-2.7.0-3106-Linux-x86_64 ~
+echo export MNE_ROOT=~/MNE-2.7.0-3106-Linux-x86_64 >> ~/.bashrc
+echo source $MNE_ROOT/bin/mne_setup_sh >> ~/.bashrc
+. ~/.bashrc
+```
+
 #### SCRIPTS
 
 Download SCRIPTS and go into it
