@@ -16,6 +16,7 @@ The pipeline was tested on a Debian wheezy 64 bits
 - Matlab or Matlab Compiler Runtime (free): tested with matlab R2013a and MCR 8.1
 - MRtrix: tested with MRtrix 3
 - FSL: tested with FSL 5.0
+- MNE: tested with MNE 2.7.0
 
 #### Installation
 Please see [installation steps](https://github.com/timpx/scripts/wiki/Installation-Steps)
