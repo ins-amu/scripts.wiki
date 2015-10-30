@@ -33,6 +33,10 @@ Anything with a `_2_struct` in its name.
 - `connectivity/bvecs`
 - `connectivity/bvals`
 
+> bvals contains a scalar value for each applied gradient, corresponding to the respective b-value. bvecs contains a 3x1 vector for each gradient, indicating the gradient direction. The entries in bvals and bvecs are as many as the number of volumes in the dwidata file. You can quickly see the contents of these two files, by typing cat bvals and cat bvecs, respectively. So the ith volume in the data corresponds to a measurement obtained after applying a diffusion-sensitising gradient with a b-value given by the ith entry in bvals and a gradient direction given by the ith vector in bvecs.
+
+[1]
+
 ### Diffusion image
 
 - `connectivity/dwi.nii.gz`
@@ -46,4 +50,4 @@ Anything with a `_2_struct` in its name.
 
 ## References
 
-- http://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/fdt1/#diffdata
+1. http://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/fdt1/#diffdata
