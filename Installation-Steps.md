@@ -30,11 +30,11 @@ already available, skip to step 2.
 1. Add the NeuroDebian repositories to your source list
 
    ```bash
-   wget -O- http://neuro.debian.net/lists/wheezy.de-m.full | sudo tee /etc/apt/sources.list.d   /neurodebian.sources.list
+   wget -O- http://neuro.debian.net/lists/jessie.us-nh.full | sudo tee /etc/apt/sources.list.d/neurodebian.sources.list
    ```
 
    ```bash
-   sudo apt-key adv --recv-keys --keyserver pgp.mit.edu 2649A5A9
+   sudo apt-key adv --recv-keys --keyserver hkp://pool.sks-keyservers.net:80 0xA5D32F012649A5A9
    ```
 
    ```bash
