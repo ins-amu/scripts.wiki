@@ -19,8 +19,8 @@ It may be easier to download Continuum's [Anaconda](http://continuum.io/download
 then install it by doing:
 
 ```bash
-wget http://09c8d0b2229f813c1b93-c95ac804525aac4b6dba79b00b39d1d3.r79.cf1.rackcdn.com/Anaconda-2.1.0-Linux-x86_64.sh
-bash Anaconda-2.1.0-Linux-x86.sh
+wget https://repo.continuum.io/archive/Anaconda3-4.4.0-Linux-x86_64.sh
+bash Anaconda-4.4.0-Linux-x86.sh
 ```
 #### FSL
 
