@@ -109,7 +109,7 @@ sudo ./install -mode silent -agreeToLicense yes
 
 The `./install` command requires `sudo` to install to `/usr/local`. If you cannot `sudo` or don't wish to install to `/usr/local`, run `./install` without arguments to use the GUI to choose an appropriate installation path.
 
-####MRtrix 3
+#### MRtrix 3
 
 
 1. Installation
