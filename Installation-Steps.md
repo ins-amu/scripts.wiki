@@ -22,7 +22,7 @@ then install it by doing:
 wget http://09c8d0b2229f813c1b93-c95ac804525aac4b6dba79b00b39d1d3.r79.cf1.rackcdn.com/Anaconda-2.1.0-Linux-x86_64.sh
 bash Anaconda-2.1.0-Linux-x86.sh
 ```
-####FSL
+#### FSL
 
 You can download FSL on the [neurodebian repository](http://neuro.debian.net/pkgs/fsl-5.0-core.html?highlight=fsl). For the most recent Ubuntu release, 14.10, this package is
 already available, skip to step 2.
