@@ -60,7 +60,7 @@ printf  "\nFSLDIR=/usr/share/fsl/5.0/\n. ${FSLDIR}/etc/fslconf/fsl.sh\nPATH=${FS
 $ wget ftp://surfer.nmr.mgh.harvard.edu/pub/dist/freesurfer/6.0.0/freesurfer-Linux-centos6_x86_64-stable-pub-v6.0.0.tar.gz
 $ sudo mv freesurfer-Linux-centos4_x86_64-stable-pub-v6.0.0.tar.gz /usr/local
 $ cd /usr/local
-$ tar xzvf freesurfer-Linux-centos4_x86_64-stable-pub-v5.3.0.tar.gz
+$ tar xzvf freesurfer-Linux-centos4_x86_64-stable-pub-v6.0.0.tar.gz
 $ touch license.txt
 ```
 You will have to [register](https://surfer.nmr.mgh.harvard.edu/registration.html), you will get a license key by mail. You have to copy this license key in the license.txt file created above.
