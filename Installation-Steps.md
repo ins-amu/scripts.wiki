@@ -16,7 +16,7 @@ NumPy and MatPlotLib are required, and easily installed on Debian like systems w
 `sudo apt-get install python-numpy python-matplotlib`
 
 It may be easier to download Continuum's [Anaconda](http://continuum.io/downloads), 
-then install it by doing:
+you can install it by doing:
 
 ```bash
 wget https://repo.continuum.io/archive/Anaconda3-4.4.0-Linux-x86_64.sh
