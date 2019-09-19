@@ -93,22 +93,6 @@ Finally check that everything is configured correctly :
 
 More info about [freesurfer installation](http://surfer.nmr.mgh.harvard.edu/fswiki/LinuxInstall)
 
-#### MATLAB or MATLAB Compiler Runtime (MCR)
-
-A few MATLAB scripts are required, which you can run with your copy
-of MATLAB or with pre-compiled scripts which require installing the
-(free) MCR (v8.1 corresponding to MATLAB 2013a), which can be done
-with the following:
-
-```bash
-mkdir mcrinstaller && cd mcrinstaller &&\
-wget http://www.mathworks.fr/supportfiles/MCR_Runtime/R2013a/MCR_R2013a_glnxa64_installer.zip &&\
-unzip MCR_R2013a_glnxa64_installer.zip &&\
-sudo ./install -mode silent -agreeToLicense yes
-```
-
-The `./install` command requires `sudo` to install to `/usr/local`. If you cannot `sudo` or don't wish to install to `/usr/local`, run `./install` without arguments to use the GUI to choose an appropriate installation path.
-
 #### MRtrix 3
 
 
