@@ -1,6 +1,6 @@
 Scripts uses / generates a number of files with special meanings. Among others:
 
-## connectivty folder
+## connectivity folder
 
 ### Diffusion image in T1 space
 
