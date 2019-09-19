@@ -1,4 +1,4 @@
-Scripts uses / generates a number of files with special meanings
+Scripts uses / generates a number of files with special meanings. Among others:
 
 ## connectivty folder
 
