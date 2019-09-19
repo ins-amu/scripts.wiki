@@ -21,12 +21,24 @@ The pipeline was tested on a Debian wheezy 64 bits
 Please see [installation steps](https://github.com/timpx/scripts/wiki/Installation-Steps)
 
 #### Run the pipeline 
+
 - Create a main directory, all data and processed data files will be in this main directory
 In this main directory you must have:
+
+##### if using your own data
 
  - a "data" directory with:
     - a "T1" directory with T1 MRI in the nifti or dicom format.
     - a "DWI" directory with dMRI data in nifti or dicom format. If in the nifti format, the bvecs and bvals files must be provided as well in the FSL format; see [Mrtrix documentation](http://userdocs.mrtrix.org/en/latest/concepts/dw_scheme.html))
+
+##### if using HCP data 
+
+ - a "data" directory with:
+    - 100307_3T_Diffusion_preproc.zip
+    - 100307_3T_Structural_preproc.zip
+    - 100307_3T_Structural_preproc_extended.zip
+
+##### in both cases
 
 - Clone this repository wherever you want, copy the example_config.sh file (you can copy it to your main directory) and edit it as needed.
 
@@ -35,6 +47,7 @@ In this main directory you must have:
 cd path_to_scripts
 bash main_surface.sh -c path_to_config/config.sh
 ```
+
 
 #### Troubleshootings
 Please check first the [FAQ](https://github.com/timpx/scripts/wiki/FAQ) page and the [issues](https://github.com/timpx/scripts/issues) to see if the bug is known.
