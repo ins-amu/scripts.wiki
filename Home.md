@@ -1,5 +1,5 @@
 ## Surface and Connectivity Reconstruction: 
-## Imaging Pipeline for TVB Simulations - SCRIPTS 0.3
+## Imaging Pipeline for TVB Simulations - SCRIPTS 0.4.1
 
 #### Introduction
 This pipeline uses T1 and diffusion MRI data to prepare surface, region mapping and connectivity for TVB simulatons in the following way:
@@ -13,7 +13,6 @@ This pipeline uses T1 and diffusion MRI data to prepare surface, region mapping 
 The pipeline was tested on a Debian wheezy 64 bits
 - Freesurfer: tested with freesurfer-x86_64-redhat-linux-gnu-stable5-20130513
 - Python: tested with python 2.7.3
-- Matlab or Matlab Compiler Runtime (free): tested with matlab R2013a and MCR 8.1
 - MRtrix: tested with MRtrix 3
 - FSL: tested with FSL 5.0
 - MNE: tested with MNE 2.7.0
