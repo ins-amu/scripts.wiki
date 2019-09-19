@@ -2,6 +2,11 @@ Numerous errors can happen during the pipeline for several reasons such as hardw
 
 Here are some tips and tricks about the errors that were already encountered:
 
+##### During the installation process, I get the following error: ./remesher/cmdremesher/cmdremesher: error while loading shared libraries: libgsl.so.0: cannot open shared object file: No such file or directory
+The issue was resolved by running the following command prior to running the pipeline:
+sudo ln -s find /usr -name libgsl.so{,.0}
+see https://github.com/ins-amu/scripts/issues/67
+
 ##### I have set up a VM with the processed data on the host computer, but Freesurfer fails
 Freesurfer does not support working on VMs with data on the host machine. 
 You should set the freesurfer directory in the guest hard drive
@@ -9,10 +14,6 @@ You should set the freesurfer directory in the guest hard drive
 ##### The pipeline suddenly fails in the middle of the mrconvert command
 Check if you have enough RAM memory.
 For instance, HCP dataset uncompressed for dMRI are huge (8 Gb), if they cannot hold in memory the pipeline will fail.
-
-##### When creating different subparcellations the pipeline fails with "out of range subscript" error.
-This happens because you T1 or more likely your dMRI data goes "out of the borders", i.e. the brain does not fit totally in the recorder MRI. Therefore the projection to the surface fails at the voxel is actually out
-of MRI. I don't have a solution to solve this issue yet.
 
 ##### I have two big regions when checking the region mapping for the surface, which one should I delete.
 Probably none of them, they should be connected. 
