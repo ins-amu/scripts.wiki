@@ -26,7 +26,7 @@ In this main directory you must have:
 
  - a "data" directory with:
     - a "T1" directory with T1 MRI in the nifti or dicom format.
-    - a "DWI" directory with dMRI data in nifti or dicom format. If in the nifti format, the bvecs and bvals files must be provided as well in the FSL format; see [Mrtrix documentation](http://www.brain.org.au/software/mrtrix/tractography/dwi.html))
+    - a "DWI" directory with dMRI data in nifti or dicom format. If in the nifti format, the bvecs and bvals files must be provided as well in the FSL format; see [Mrtrix documentation](http://userdocs.mrtrix.org/en/latest/concepts/dw_scheme.html))
 
 - Clone this repository wherever you want, copy the example_config.sh file (you can copy it to your main directory) and edit it as needed.
 
