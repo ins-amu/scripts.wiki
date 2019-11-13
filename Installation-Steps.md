@@ -154,4 +154,19 @@ Download SCRIPTS and go into it
 git clone https://github.com/timpx/scripts
 cd scripts
 ```
+
+If when executing SCRIPTS you get the following error:
+
+```bash
+./remesher/cmdremesher/cmdremesher: error while loading shared libraries: libgsl.so.0: cannot open shared object file: No such file or directory
+```
+
+you just need to add a link to the relevant library:
+
+```bash
+find /usr -name libgsl.so*
+sudo ln -s /usr/lib/x86_64-linux-gnu/libgsl.so.23.0.0 /usr/lib/x86_64-linux-gnu/libgsl.so.0
+```
+(Your specific number of version my change depending on the result of the `find` command.)
+
 You are now good to go!
